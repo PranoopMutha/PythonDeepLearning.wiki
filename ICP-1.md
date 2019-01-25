@@ -51,4 +51,8 @@ Name: Mutha, Naga Venkata Satya Pranoop
 **Click here for Source Code:** [Source Code](https://github.com/PranoopMutha/PythonDeepLearning/blob/master/ICP%201.py)
 
 
+**References:**
+
+1. https://sebastianraschka.com/Articles/2014_python_2_3_key_diff.html
+1. https://stackoverflow.com/questions/24878174/how-to-count-digits-letters-spaces-for-a-string-in-python
 
