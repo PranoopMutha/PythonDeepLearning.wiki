@@ -6,32 +6,39 @@ Name: Mutha, Naga Venkata Satya Pranoop
 
 ![](https://github.com/PranoopMutha/PythonDeepLearning/blob/master/diff2.JPG)
 
-**Code Snippets and Output:**
 
-**2. Reversal:**
+**Reversal Code Snippet:**
 
 ![](https://github.com/PranoopMutha/PythonDeepLearning/blob/master/codea.JPG)
 
+**Reversal Output:**
+
 ![](https://github.com/PranoopMutha/PythonDeepLearning/blob/master/outputa.JPG)
 
-**3. Arithmetic Operations:**
+**Arithmetic Operations Code Snippet:**
 
 ![](https://github.com/PranoopMutha/PythonDeepLearning/blob/master/code%20b.JPG)
+
+**Arithmetic Operations Output:**
 
 ![](https://github.com/PranoopMutha/PythonDeepLearning/blob/master/output%20b.JPG)
 
 **4. Count Letters, Words and Digits**
 
-**Example 1:**
+**Example 1 Code Snippet:**
 
 ![](https://github.com/PranoopMutha/PythonDeepLearning/blob/master/code%20c1.JPG)
+
+**Example 1 Output:**
 
 ![](https://github.com/PranoopMutha/PythonDeepLearning/blob/master/output%20c1.JPG)
 
 
-**Example 2:**
+**Example 2 Code Snippet:**
 
 ![](https://github.com/PranoopMutha/PythonDeepLearning/blob/master/code%20c2.JPG)
+
+**Example 2 Output:**
 
 ![](https://github.com/PranoopMutha/PythonDeepLearning/blob/master/output%20c2.JPG)
 
