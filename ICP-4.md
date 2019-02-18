@@ -1,5 +1,5 @@
-NAME: MUTHA, NAGA VENKATA SATYA PRANOOP
-CLASS ID: 23
+**NAME: MUTHA, NAGA VENKATA SATYA PRANOOP** <br>
+**CLASS ID: 23**
 
 <hr><hr>
 
@@ -46,7 +46,7 @@ CLASS ID: 23
 
 ![](https://github.com/PranoopMutha/PythonDeepLearning/blob/master/ICP/ICP%204/documentation/Naive%20bayes%20output.png)
 
-* Here, we got 95.26% accuracy for the Naive Bayes.
+* Here, we got **95.26% accuracy for the Naive Bayes**.
 
 **Linear SVM with K-fold cross validation:**
 
@@ -54,7 +54,7 @@ CLASS ID: 23
 
 ![](https://github.com/PranoopMutha/PythonDeepLearning/blob/master/ICP/ICP%204/documentation/svm%20linear%20output.png)
 
-* Here, we got 95.2% accuracy for the Linear SVM.
+* Here, we got **95.2% accuracy for the Linear SVM**.
 
 **SVM using RBF kernel with K-fold cross validation:**
 
@@ -62,7 +62,7 @@ CLASS ID: 23
 
 ![](https://github.com/PranoopMutha/PythonDeepLearning/blob/master/ICP/ICP%204/documentation/svm%20rbf%20kernel%20output.png)
 
-* Here, we got 95.6% accuracy for the Linear SVM.
+* Here, we got **95.6% accuracy for the Linear SVM**.
 
 <hr>
 
