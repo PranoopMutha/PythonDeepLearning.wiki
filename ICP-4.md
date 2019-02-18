@@ -38,7 +38,35 @@ CLASS ID: 23
 
 * This is where the cross validation comes to play. What it does is, it also splits the data set into equal partitions, say if there are 150 readings, it splits to 5 partitions, takes one part for the testing (say part 1) and the rest of the part for training. Then, for the next time it takes another part for testing (say part 2) and the rest of the part for training. In this way it uses the whole data set for training and testing. Then takes the average of all the results, leading to the final result. The most famous one is K-fold cross validation, where it splits data into K-equal partitions, use one of the fold as the testing set and union of remaining sets as training set. Then we calculate the testing accuracy of our model. We repeat the process of choosing train and test from different folds, and calculating training error K-times(number of folds). Then we use average training accuracy as the estimate. </p>
 
+**Code Snippets and Output:**
+
 **Naive Bayes with K-fold cross validation:**
 
+![](https://github.com/PranoopMutha/PythonDeepLearning/blob/master/ICP/ICP%204/documentation/naive%20bayes%20code.JPG)
+
+![](https://github.com/PranoopMutha/PythonDeepLearning/blob/master/ICP/ICP%204/documentation/Naive%20bayes%20output.png)
+
+* Here, we got 95.26% accuracy for the Naive Bayes.
+
+**Linear SVM with K-fold cross validation:**
+
+![](https://github.com/PranoopMutha/PythonDeepLearning/blob/master/ICP/ICP%204/documentation/svm%20linear%20code.JPG)
+
+![](https://github.com/PranoopMutha/PythonDeepLearning/blob/master/ICP/ICP%204/documentation/svm%20linear%20output.png)
+
+* Here, we got 95.2% accuracy for the Linear SVM.
+
+**SVM using RBF kernel with K-fold cross validation:**
+
+![](https://github.com/PranoopMutha/PythonDeepLearning/blob/master/ICP/ICP%204/documentation/svm%20rbf%20code.JPG)
+
+![](https://github.com/PranoopMutha/PythonDeepLearning/blob/master/ICP/ICP%204/documentation/svm%20rbf%20kernel%20output.png)
+
+* Here, we got 95.6% accuracy for the Linear SVM.
+
+<hr>
+<hr>
+
+**References:**
 
 
