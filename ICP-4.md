@@ -69,4 +69,14 @@ CLASS ID: 23
 
 **References:**
 
+* https://medium.com/@rabinpoudyal1995/train-test-split-and-cross-validation-in-python-434ecba10909
+
+* https://www.analyticsvidhya.com/blog/2018/05/improve-model-performance-cross-validation-in-python-r/
+
+* https://stackoverflow.com/questions/16379313/how-to-use-the-a-k-fold-cross-validation-in-scikit-with-naive-bayes-classifier-a
+
+* https://scikit-learn.org/stable/auto_examples/svm/plot_iris.html
+
+* https://www.kaggle.com/fabianobizarro/iris-classification
+
 
