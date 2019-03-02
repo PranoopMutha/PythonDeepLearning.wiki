@@ -26,6 +26,8 @@ The K Means Algorithm
 
 **Code Snippet and Ouptut:**
 
+**Code Explanation:**
+
 
 ![](https://github.com/PranoopMutha/PythonDeepLearning/blob/master/ICP/ICP%205/documentation/Screenshot%20(120).png)
 
