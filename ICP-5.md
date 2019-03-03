@@ -36,3 +36,10 @@ The K Means Algorithm
 **K - Means Clustering and Silhouette Score:**
 
 ![](https://github.com/PranoopMutha/PythonDeepLearning/blob/master/ICP/ICP%205/documentation/Screenshot%20(121).png)
+
+<hr>
+
+**Source Code:** [Click here for ICP 5 Source Code](https://github.com/PranoopMutha/PythonDeepLearning/tree/master/ICP/ICP%205/source)
+
+
+
