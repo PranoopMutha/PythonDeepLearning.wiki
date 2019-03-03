@@ -41,5 +41,8 @@ The K Means Algorithm
 
 **Source Code:** [Click here for ICP 5 Source Code](https://github.com/PranoopMutha/PythonDeepLearning/tree/master/ICP/ICP%205/source)
 
+<br>
+
+**Video Link:** [Click here for Video](https://youtu.be/QEqTI_tgmcc)
 
 
